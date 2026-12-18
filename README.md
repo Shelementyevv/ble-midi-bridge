@@ -94,6 +94,7 @@ Full setup notes, including connecting over Bluetooth vs USB and using a virtual
 | **For** | *Piano Rooms* &amp; *Visual Pianos* | Letter-key piano games (Virtual Piano style) |
 | **Velocity (dynamics)** | Yes | Usually no |
 | **Sustain pedal** | Yes | Yes (held as the Space bar) |
+| **Soft + middle pedals** | Yes, in *Piano Hall* (turn the checkbox off for other games) | No |
 | **Setup** | Click the in-game MidiConnect button | Just focus the game |
 
 ## Troubleshooting

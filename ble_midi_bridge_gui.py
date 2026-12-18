@@ -57,7 +57,7 @@ PIANO_LOW, PIANO_HIGH = 21, 108  # A0 .. C8
 _NOTE_NAMES = ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"]
 
 CONFIG_PATH = Path.home() / ".ble_midi_bridge_gui.json"
-APP_VERSION = "1.1"
+APP_VERSION = "1.2"
 
 # Embedded app icon (128px PNG, base64) for the window/taskbar icon at runtime.
 ICON_PNG_B64 = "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"
@@ -69,6 +69,7 @@ ICON_PNG_B64 = "iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAX7klEQVR4nO2deZRc
 VIRTUAL_PORT_NAME = "BLE-MIDI Bridge"
 VIRTUAL_OUT_SUPPORTED = not sys.platform.startswith("win")
 BUILTIN_PORT_LABEL = "Built-in port (this app - no loopMIDI needed)"
+NO_PORT_LABEL = "(none - Roblox only)"
 
 
 def note_name(num: int) -> str:
@@ -126,8 +127,12 @@ class BLEMIDIParser:
                         messages.append([nxt])
                         pos += 1
                     else:
+                        # A new message cut the SysEx short. Step back onto its
+                        # timestamp byte so it is parsed as a message: it used to
+                        # be read as a timestamp and the note after it was lost.
                         self.in_sysex = False
                         self.sysex_buffer = []
+                        pos -= 1
                 else:
                     if len(self.sysex_buffer) < 4096:  # cap: a lost EOX can't grow it forever
                         self.sysex_buffer.append(byte)
@@ -189,6 +194,27 @@ def clamp(v, lo, hi):
 # Each event = the numpad '*' (multiply) delimiter, then four base-12 digits:
 # [note//12, note%12, value//12, value%12]. Digits 0-9 are numpad 0-9, 10 is
 # numpad '-', 11 is numpad '+'. Sustain (CC64) is sent as virtual note 143.
+# Since v1.2 the other two piano pedals have ids too, in the range the protocol
+# left unused (128-142): the middle pedal (sostenuto, CC66) is 141 and the soft
+# pedal (una corda, CC67) is 142, value 0-127 like sustain's. Piano Hall reads
+# them; a game that doesn't know them should be sent only sustain (the "Soft +
+# middle pedals" checkbox).
+_MC_PEDAL_IDS = {64: 143, 66: 141, 67: 142}
+# The soft pedal is continuous: sent in steps this wide, so a slow press is a
+# handful of packets and not a hundred (each packet is five keystrokes).
+_MC_SOFT_STEP = 8
+
+
+def _pedal_value(cc, value):
+    """The value actually sent for a pedal: sustain as is (half-pedalling), the
+    middle pedal as up/down, the soft pedal in _MC_SOFT_STEP steps."""
+    if cc == 66:
+        return 127 if value >= 64 else 0
+    if cc == 67:
+        if value <= 0:
+            return 0
+        return min(127, max(_MC_SOFT_STEP, int(round(value / _MC_SOFT_STEP)) * _MC_SOFT_STEP))
+    return value
 _MC_DIGITS = ["num0", "numpad1", "numpad2", "numpad3", "numpad4", "numpad5",
               "numpad6", "numpad7", "numpad8", "numpad9", "subtract", "add"]
 
@@ -209,8 +235,8 @@ def midiconnect_keys(msg):
     elif high == 0x80 or (high == 0x90 and len(msg) >= 3 and msg[2] == 0):
         note = msg[1]
         digits = [note // 12, note % 12, 0, 0]
-    elif high == 0xB0 and len(msg) >= 3 and msg[1] == 64:  # sustain pedal
-        ctrl, value = 143, msg[2]
+    elif high == 0xB0 and len(msg) >= 3 and msg[1] in _MC_PEDAL_IDS:  # a pedal
+        ctrl, value = _MC_PEDAL_IDS[msg[1]], msg[2]
         digits = [ctrl // 12, ctrl % 12, value // 12, value % 12]
     else:
         return None
@@ -303,9 +329,15 @@ class RobloxKeySender:
         self._q = queue.Queue()
         self._pdi = None
         self._failed = False
-        self._last_sustain = None
+        self.extra_pedals = True      # midiconnect: also send the soft + middle pedals
+        # What the game has been told. Touched ONLY by the worker thread (v1.2):
+        # the caller threads used to share the pedal bookkeeping, and a release
+        # could be lost between a panic and the next pedal press.
+        self._last_sustain = None     # last CC64 value sent (None = not known)
+        self._last_pedal = {}         # cc (66 / 67) -> last value sent
         self._held = set()            # notes held down (midiconnect release tracking)
         self._space_down = False      # keyboard-mode sustain state
+        self._warned = False          # one log line for a worker error, not a flood
         self._thread = threading.Thread(target=self._run, daemon=True)
         self._thread.start()
 
@@ -316,19 +348,37 @@ class RobloxKeySender:
         high = msg[0] & 0xF0
         if high not in (0x80, 0x90, 0xB0):
             return  # only notes + pedal matter; skip bend/aftertouch/etc early
-        if high == 0xB0:
-            if len(msg) < 3 or msg[1] != 64:
-                return  # only the sustain pedal is meaningful
-            if msg[2] == self._last_sustain:
-                return  # collapse the piano's repeated pedal messages
-            self._last_sustain = msg[2]
-        self._q.put(bytes(msg))
+        # A cut-off or damaged message (a packet that ended after its status
+        # byte, a data byte with the top bit set) used to reach the worker and
+        # end its thread for good: every later note was silently lost.
+        if len(msg) < 3 or msg[1] > 127 or msg[2] > 127:
+            return
+        if high == 0xB0 and msg[1] not in _MC_PEDAL_IDS:
+            return  # only the pedals are meaningful
+        # The mode and the pedal option travel with the message, so one still
+        # in the queue is typed the way it was meant when it was sent.
+        self._q.put(("msg", self.mode, self.extra_pedals, bytes(msg[:3])))
 
     def release_all(self):
-        """Refocus Roblox and lift everything this sender currently holds."""
+        """Lift everything this sender holds in the game. With Roblox output on
+        it also refocuses the game and sends a sustain-off as a backstop; with it
+        off, only keys and pedals it knows are still down are lifted."""
         if self._failed:
             return
-        self._q.put(("release_all",))
+        self._q.put(("release_all", self.mode, self.enabled))
+
+    def configure(self, enabled, mode, extra_pedals):
+        """Apply the Roblox settings. Whatever is held under the OLD settings is
+        let go first: unticking the output, changing the game type or unticking
+        the soft + middle pedals used to drop the later key-ups and pedal-ups,
+        leaving them stuck in the game (and Space held on the whole PC)."""
+        if self.enabled and (not enabled or mode != self.mode):
+            self._q.put(("release_all", self.mode, True))
+        elif self.extra_pedals and not extra_pedals:
+            self._q.put(("lift_pedals",))
+        self.enabled = enabled
+        self.mode = mode
+        self.extra_pedals = extra_pedals
 
     def focus(self):
         self._q.put(("focus",))
@@ -363,7 +413,9 @@ class RobloxKeySender:
             return False
 
     def _focus_roblox(self):
-        """Best-effort: bring the Roblox window to the foreground."""
+        """Best-effort: bring the Roblox window to the foreground. Returns False
+        only when it is sure no Roblox window has the keyboard (so a release is
+        not typed into a chat box or a document)."""
         try:
             import ctypes
             u = ctypes.windll.user32
@@ -371,8 +423,15 @@ class RobloxKeySender:
             if hwnd:
                 u.SetForegroundWindow(hwnd)
                 time.sleep(0.05)
+                return True
+            # no game window by that exact title: fine if what is in front is
+            # still Roblox (Studio, a renamed window), otherwise don't type
+            fg = u.GetForegroundWindow()
+            buf = ctypes.create_unicode_buffer(256)
+            u.GetWindowTextW(fg, buf, 256)
+            return "roblox" in buf.value.lower()
         except Exception:
-            pass
+            return True
 
     # --- midiconnect (Piano Rooms) helpers ---
     def _press_keys(self, msg):
@@ -426,41 +485,98 @@ class RobloxKeySender:
             self._set_space(msg[2] >= 64)
         # note-offs are ignored: Virtual Piano notes are triggered on key-down
 
+    def _holding(self):
+        """Is anything this sender typed still down in the game?"""
+        return bool(self._held or self._space_down or self._last_sustain
+                    or any(self._last_pedal.values()))
+
+    def _lift_pedals(self):
+        for cc, value in list(self._last_pedal.items()):
+            if value:  # soft / middle pedal still down
+                self._press_keys(bytes([0xB0, cc, 0]))
+        self._last_pedal.clear()
+
+    def _release(self, mode, backstop):
+        # Space and Shift are real keys held on the whole PC: always let go.
+        self._set_space(False)
+        if mode == "keyboard":
+            try:
+                self._pdi.keyUp("shiftleft")
+            except Exception:
+                pass
+        # The numpad releases are typed text: only into a Roblox window.
+        if self._focus_roblox():
+            for note in sorted(self._held):
+                self._press_keys(bytes([0x80, note, 0]))
+            if self._last_sustain or (backstop and mode == "midiconnect"):
+                self._press_keys(bytes([0xB0, 64, 0]))  # sustain off
+            self._lift_pedals()
+        self._held.clear()
+        self._last_sustain = None
+        self._last_pedal.clear()
+
+    def _handle(self, item):
+        kind = item[0]
+        if kind == "focus":
+            if self._ensure():
+                self._focus_roblox()
+            return
+        if kind == "lift_pedals":
+            if any(self._last_pedal.values()) and self._ensure():
+                self._lift_pedals()
+            return
+        if kind == "release_all":
+            _, mode, backstop = item
+            # nothing held and the output is off: no focus grab, no keystrokes
+            if (backstop or self._holding()) and self._ensure():
+                self._release(mode, backstop)
+            return
+        _, mode, extra, msg = item
+        if not self._ensure():
+            return
+        high = msg[0] & 0xF0
+        if mode == "keyboard":
+            self._kbd_message(msg)
+            return
+        if high == 0xB0:
+            cc, value = msg[1], msg[2]
+            if cc == 64:
+                if value == self._last_sustain:
+                    return  # collapse the piano's repeated pedal messages
+                self._last_sustain = value
+            else:
+                # the middle + soft pedals (v1.2): only a real change is sent
+                if not extra:
+                    return
+                value = _pedal_value(cc, value)
+                if value == self._last_pedal.get(cc, 0) and cc in self._last_pedal:
+                    return
+                if value == 0 and cc not in self._last_pedal:
+                    return  # at rest and never pressed: nothing to say
+                self._last_pedal[cc] = value
+                msg = bytes([msg[0], cc, value])
+        elif high == 0x90 and msg[2] > 0:
+            self._held.add(msg[1])
+        else:
+            self._held.discard(msg[1])
+        self._press_keys(msg)
+
     def _run(self):
         while True:
             item = self._q.get()
             if item is None:
                 continue
-            if not self._ensure():
-                continue
-            if isinstance(item, tuple):
-                if item[0] == "focus":
-                    self._focus_roblox()
-                elif item[0] == "release_all":
-                    self._focus_roblox()
-                    if self.mode == "keyboard":
-                        self._set_space(False)
-                        try:
-                            self._pdi.keyUp("shiftleft")
-                        except Exception:
-                            pass
-                    else:
-                        for note in sorted(self._held):
-                            self._press_keys(bytes([0x80, note, 0]))
-                        self._press_keys(bytes([0xB0, 64, 0]))  # sustain off
-                    self._held.clear()
-                    self._last_sustain = None
-                continue
-            msg = item
-            if self.mode == "keyboard":
-                self._kbd_message(msg)
-                continue
-            high = msg[0] & 0xF0
-            if high == 0x90 and len(msg) >= 3 and msg[2] > 0:
-                self._held.add(msg[1])
-            elif high == 0x80 or (high == 0x90 and len(msg) >= 3 and msg[2] == 0):
-                self._held.discard(msg[1])
-            self._press_keys(msg)
+            # One bad message must never end this thread: it is the only thing
+            # that types into the game, and it used to die without a word.
+            try:
+                self._handle(item)
+            except Exception as e:
+                if not self._warned:
+                    self._warned = True
+                    try:
+                        self._log(f"Roblox output skipped a message: {e}")
+                    except Exception:
+                        pass
 
 
 def piano_layout(width, height):
@@ -508,6 +624,7 @@ class BridgeController:
         self.midiout = None
         self.parser = BLEMIDIParser()
         self.active_map = {}     # (channel, in_note) -> out_note actually sent
+        self._rbx_map = {}       # (channel, note played) -> note sent to Roblox
         self._last_cc = {}       # (channel, controller) -> last value sent (de-dup)
         self._send_err = False
         self._stop = None        # asyncio.Event, created on connect
@@ -598,10 +715,15 @@ class BridgeController:
                 key=lambda t: t[0].lower(),
             )
             self.emit("devices", found)
-            self.emit("status", "Scan complete", "idle")
+            # A connection started while the scan ran owns the status line now:
+            # "Scan complete" used to arrive after "Connected" and leave the
+            # window looking disconnected, with Disconnect greyed out.
+            if not self._active:
+                self.emit("status", "Scan complete", "idle")
         except Exception as e:
             self.emit("log", f"Scan error: {e}")
-            self.emit("status", "Scan failed", "error")
+            if not self._active:
+                self.emit("status", "Scan failed", "error")
 
     # -- MIDI output --------------------------------------------------------
     def list_output_ports(self):
@@ -762,7 +884,9 @@ class BridgeController:
 
     async def _bridge(self, address):
         from bleak import BleakClient
+        live = False
         while not self._stop.is_set():
+            live = False  # did this attempt get as far as a working link?
             try:
                 self.emit("status", "Connecting...", "scan")
                 async with BleakClient(address) as client:
@@ -797,6 +921,7 @@ class BridgeController:
                             self._wwr_max = max(5, int(gc.max_write_without_response_size))
                     except Exception:
                         pass
+                    live = True
                     self.emit("status", "Connected", "ok")
                     self.emit("log", f"Connected to {address}")
                     self.emit("log", f"BLE negotiated: MTU {self._mtu}, "
@@ -814,6 +939,15 @@ class BridgeController:
                 self._char = None
                 self._play_stop = True  # any playback needs a live connection
 
+            # The link is gone, so no key-up or pedal-up is coming for anything
+            # that was down: let it all go now. (This only ran after the whole
+            # loop, so with auto-reconnect on a drop left notes and pedals
+            # stuck - and Space held - for as long as it kept retrying.)
+            # Only after a live link: a failed retry has nothing to release, and
+            # a release refocuses the game.
+            if live:
+                self._panic()
+            self.parser = BLEMIDIParser()  # no half-read message carries over
             if self.user_disconnect or self._stop.is_set():
                 break
             if not self.auto_reconnect:
@@ -821,7 +955,8 @@ class BridgeController:
             self.emit("status", "Reconnecting...", "scan")
             await asyncio.sleep(2)
 
-        self._panic()  # clear anything stuck on the way out
+        if not live:
+            self._panic()  # (a live link was already cleared above)
         self._active = False
         self.emit("status", "Disconnected", "idle")
         self.emit("clear")
@@ -845,10 +980,19 @@ class BridgeController:
                 self.emit("log", f"MIDI output error (is LoopBe muted?): {e}")
 
     def _roblox_msg(self, msg):
-        """Apply the live transpose to notes before Roblox encoding."""
+        """Apply the live transpose to notes before Roblox encoding. A key-up
+        gets the note its key-down was sent as: changing the transpose while a
+        key was held used to send the key-up for a different note, and the
+        first one rang on in the game."""
         high = msg[0] & 0xF0
-        if high in (0x80, 0x90) and len(msg) >= 3 and self.transpose:
-            return bytes([msg[0], clamp(msg[1] + self.transpose, 0, 127), msg[2]])
+        if high in (0x80, 0x90) and len(msg) >= 3:
+            key = (msg[0] & 0x0F, msg[1])
+            if high == 0x90 and msg[2] > 0:
+                out = clamp(msg[1] + self.transpose, 0, 127)
+                self._rbx_map[key] = out
+            else:
+                out = self._rbx_map.pop(key, clamp(msg[1] + self.transpose, 0, 127))
+            return bytes([msg[0], out, msg[2]])
         return bytes(msg)
 
     def _forward(self, msg):
@@ -914,8 +1058,10 @@ class BridgeController:
     def _panic(self):
         # Release Roblox keys and reset the visualizer even when no MIDI port
         # is open (Roblox-only mode) - otherwise stuck keys never clear.
-        if self.roblox.enabled:
-            self.roblox.release_all()
+        # (Also with Roblox output unticked: the sender lifts what it still
+        # holds, and types nothing if that is nothing.)
+        self.roblox.release_all()
+        self._rbx_map.clear()
         if self.midiout is not None:
             for (ch, _note), out_note in list(self.active_map.items()):
                 self._safe_send([0x80 | ch, out_note, 0])
@@ -1276,8 +1422,7 @@ class BridgeController:
 
     def stop_play(self):
         self._play_stop = True
-        if self.roblox.enabled:
-            self.roblox.release_all()
+        self.roblox.release_all()
 
     def pause_toggle(self):
         self._play_pause = not self._play_pause
@@ -1531,7 +1676,7 @@ class BridgeController:
         if high == 0xB0 and len(data) >= 3:
             self.emit("cc", data[1], data[2])
             if self.roblox.enabled:
-                self.roblox.send(bytes(data))   # sustain (CC64) is the only one used
+                self.roblox.send(bytes(data))   # the pedals (CC64/66/67) are the only ones used
         if self.play_to_output and self.midiout is not None and 0x80 <= data[0] < 0xF0:
             self._safe_send(list(data))
         return od
@@ -1548,13 +1693,17 @@ class BridgeController:
                 # (orig channel, note) -> (exact piano Note-Off bytes, transposed note)
                 held = {}
                 self.emit("play_clock", 0.0, True)
-                if self.wait_mode:
+                # Read ONCE per pass: ticking "Wait for my notes" while a normal
+                # pass was running used to skip that pass's clean-up, leaving its
+                # notes and the sustain pedal on.
+                waiting = self.wait_mode
+                if waiting:
                     await self._run_playback_wait(sched)
                 elif self.source_mode == "ble" and self._client is not None:
                     await self._run_playback_ble(sched, held)
                 else:
                     await self._run_playback_wired(sched, held)
-                if self.wait_mode:
+                if waiting:
                     # Nothing was sent anywhere in wait mode; a backstop would
                     # only cut the user's own sustain pedal.
                     self.emit("clear")
@@ -1562,6 +1711,8 @@ class BridgeController:
                     await self._finish_playback(held)
                 if self._play_stop or not self.loop_play or not self._can_play():
                     break
+                if waiting and not self._active:
+                    break  # (no piano to wait for: a looped pass would restart for ever)
                 await asyncio.sleep(0.15)  # brief gap before the file repeats
         except Exception as e:
             self.emit("log", f"Playback error: {e}")
@@ -1641,8 +1792,10 @@ class BridgeController:
         while idx < n:
             if self._play_stop or not self._can_play():
                 break
-            while self._play_pause and not self._play_stop:
-                await asyncio.sleep(0.03)
+            if self._play_pause:
+                await self._pause_release(held)
+                while self._play_pause and not self._play_stop:
+                    await asyncio.sleep(0.03)
                 next_t = self.loop.time()
             if self._play_stop or not self._can_play():
                 break
@@ -1653,11 +1806,30 @@ class BridgeController:
                 idx += 1
             next_t += (play_s - prev_play) / max(0.1, self.play_tempo)
             prev_play = play_s
-            now = self.loop.time()
-            if next_t > now:
-                await asyncio.sleep(next_t - now)
-            elif now - next_t > 0.12:
-                next_t = now
+            # Wait for this group's time in short slices, so Stop and Pause act
+            # at once. (One long sleep covered a whole rest: Stop pressed during
+            # a 4-second rest still played the next chord, and Play refused to
+            # start again until it had.)
+            stopped = False
+            while True:
+                now = self.loop.time()
+                left = next_t - now
+                if self._play_stop or not self._can_play():
+                    stopped = True
+                    break
+                if self._play_pause:
+                    await self._pause_release(held)
+                    while self._play_pause and not self._play_stop:
+                        await asyncio.sleep(0.03)
+                    next_t = self.loop.time() + max(0.0, left)
+                    continue
+                if left <= 0:
+                    break
+                await asyncio.sleep(min(0.03, left))
+            if stopped:
+                break
+            if self.loop.time() - next_t > 0.12:
+                next_t = self.loop.time()
             out = []
             for d in group:
                 pm = self._dispatch_event(d, held)
@@ -1684,6 +1856,7 @@ class BridgeController:
             if self._play_stop or self._client is None:
                 break
             if self._play_pause:
+                await self._pause_release(held)
                 while self._play_pause and not self._play_stop:
                     await asyncio.sleep(0.02)
                 prev = self.loop.time()  # don't advance musical time while paused
@@ -1714,6 +1887,24 @@ class BridgeController:
                 self.emit("play_progress", min(music, total_s), total_s)
             await asyncio.sleep(self._ble_interval)
 
+    async def _pause_release(self, held):
+        """Pause: let go of what is sounding on every destination. Held notes
+        and the pedals used to ring (and Space stay down) for the whole pause.
+        Their own Note-Offs later in the file are then harmless repeats."""
+        offs = []
+        for (ch, _note), (piano_off, tnote) in held.items():
+            offs.append(piano_off)
+            if self.play_to_output and self.midiout is not None:
+                self._safe_send([0x80 | ch, tnote, 0])
+        held.clear()
+        for ch in range(16):
+            if self.play_to_output and self.midiout is not None:
+                self._safe_send([0xB0 | ch, 64, 0])
+            offs.append(bytes([0xB0 | ch, 64, 0]))
+        await self._emit_piano(offs)
+        self.roblox.release_all()
+        self.emit("clear")
+
     async def _finish_playback(self, held):
         """Release everything still sounding on every destination: exact Note-Offs
         to the piano and the virtual port (using the pitch actually sent), a held-
@@ -1725,8 +1916,7 @@ class BridgeController:
             if self.play_to_output and self.midiout is not None:
                 self._safe_send([0x80 | ch, tnote, 0])
         await self._emit_piano(piano_offs)
-        if self.roblox.enabled:
-            self.roblox.release_all()
+        self.roblox.release_all()
         backstop = []
         for ch in range(16):
             if self.play_to_output and self.midiout is not None:
@@ -2908,6 +3098,10 @@ class App(tk.Tk):
         self.after(33, self._poll_queue)
         self.refresh_ports()
         self.protocol("WM_DELETE_WINDOW", self._on_close)
+        # a number TYPED into a box takes effect on Enter or on leaving the box
+        # (a Spinbox's own command only fires for its arrows)
+        self.bind_class("TSpinbox", "<FocusOut>", self._spin_commit, add="+")
+        self.bind_class("TSpinbox", "<Return>", self._spin_commit, add="+")
 
         self._append_log("Tip: 'Load MIDI / Sheet...' opens .mid files AND "
                          "MusicXML scores (.musicxml/.mxl). 'Sheet music...' "
@@ -3028,7 +3222,7 @@ class App(tk.Tk):
         self.port_cb = ttk.Combobox(conn, state="readonly", values=[])
         self.port_cb.grid(row=2, column=1, sticky="ew", pady=(8, 0))
         self._tip(self.port_cb, "The virtual MIDI port to forward to (the built-in "
-                  "port, LoopBe, or loopMIDI). Leave blank if you only play into "
+                  "port, LoopBe, or loopMIDI). Choose \"(none - Roblox only)\" if you only play into "
                   "Roblox.")
         ttk.Label(conn, text="(LoopBe / loopMIDI - optional)",
                   style="Muted.TLabel").grid(row=2, column=2, padx=(8, 0),
@@ -3125,6 +3319,13 @@ class App(tk.Tk):
         self._tip(self.roblox_mode_cb, "MidiConnect: for Piano Rooms / Visual Pianos "
                   "- full velocity and sustain. QWERTY output: for the many "
                   "letter-key piano games - sharps on Shift, sustain on Space.")
+        self.extra_pedals_var = tk.BooleanVar(value=True)
+        self._tip(ttk.Checkbutton(rbx, text="Soft + middle pedals",
+                                  variable=self.extra_pedals_var, command=self._sync_settings),
+                  "MidiConnect only: also send the soft pedal and the middle "
+                  "(sostenuto) pedal, from your piano or a MIDI file. Piano Hall "
+                  "plays them. Turn this off for a game that only knows the "
+                  "sustain pedal.").pack(side="left", padx=(10, 0))
         self._tip(ttk.Button(rbx, text="Test", width=6, command=self.on_test_roblox),
                   "Plays a C-major scale into the game so you can confirm the keys "
                   "are landing before you play.").pack(side="left", padx=(8, 0))
@@ -3391,6 +3592,11 @@ class App(tk.Tk):
         while i < len(spans) and spans[i][0] <= horizon:
             s, e, note, ti = spans[i]
             i += 1
+            if e < now - 0.4:
+                # already over (the lane was rebuilt mid-song by a resize or the
+                # checkbox): drawing these used to fill the lane's budget and
+                # leave it empty for a few seconds
+                continue
             g = self._fall_geom.get(note)
             if g is None or len(self._fall_items) > 600:  # black-MIDI guard
                 continue
@@ -3407,6 +3613,16 @@ class App(tk.Tk):
         self._fall_idx = i
         while self._fall_items and self._fall_items[0][2] < now - 0.4:
             c.delete(self._fall_items.popleft()[0])
+        if len(self._fall_items) > 300:
+            # one long held note at the head must not keep every finished
+            # rectangle behind it alive until the lane's budget is full
+            keep = type(self._fall_items)()
+            for it in self._fall_items:
+                if it[2] < now - 0.4:
+                    c.delete(it[0])
+                else:
+                    keep.append(it)
+            self._fall_items = keep
 
     def _paint_wait(self, note, on):
         """Amber = 'play this now' (wait-for-notes mode). Each waiting key is
@@ -3611,7 +3827,13 @@ class App(tk.Tk):
         try:
             while True:
                 ev = self.q.get_nowait()
-                self._handle(ev)
+                try:
+                    self._handle(ev)
+                except Exception as e:  # one bad event must not stop the window updating
+                    try:
+                        self._append_log(f"Display error ({ev[0]}): {e}")
+                    except Exception:
+                        pass
         except queue.Empty:
             pass
         if self._recording:
@@ -3625,6 +3847,12 @@ class App(tk.Tk):
             _, text, key = ev
             self.status_lbl.configure(text=text)
             self.status_dot.itemconfig(self._dot, fill=STATUS_COLORS.get(key, MUTED))
+            if key == "busy":
+                # scanning: no second scan and no connect until it is done
+                # (this key was unknown here, so both stayed clickable)
+                self.scan_btn.configure(state="disabled")
+                self.connect_btn.configure(state="disabled")
+                return
             busy = key in ("ok", "scan")
             self.connect_btn.configure(state="disabled" if busy else "normal")
             self.disconnect_btn.configure(state="normal" if busy else "disabled")
@@ -3710,14 +3938,18 @@ class App(tk.Tk):
             self.sheet_btn.configure(
                 state="normal" if self._tracks_meta else "disabled")
             self._loaded_name = info["name"]
-            self.file_lbl.configure(
-                text=f"{info['name']}  -  {info['notes']} notes, {info['length']:.0f}s")
+            self._file_label = f"{info['name']}  -  {info['notes']} notes, {info['length']:.0f}s"
+            self.file_lbl.configure(text=self._file_label)
+            # an open Tracks window still lists the OLD file's tracks
+            if getattr(self, "_trk_win", None) and self._trk_win.winfo_exists():
+                self._trk_win.destroy()
             self._midi_len = info['length']
             self.time_lbl.configure(text=f"0:00 / {self._fmt_time(self._midi_len)}")
             self.play_btn.configure(state="normal")
             self._append_log(f"Loaded {info['name']}")
         elif kind == "midi_load_failed":
-            self.file_lbl.configure(text="No file loaded")
+            # the file loaded before is still loaded (and Play still plays it)
+            self.file_lbl.configure(text=getattr(self, "_file_label", None) or "No file loaded")
             messagebox.showerror("Could not load MIDI", ev[1])
             self._append_log(f"MIDI load failed: {ev[1]}")
         elif kind == "log":
@@ -3745,19 +3977,24 @@ class App(tk.Tk):
         except Exception as e:
             self._append_log(f"Could not list MIDI ports: {e}")
             real_ports = []
-        display = ([BUILTIN_PORT_LABEL] if VIRTUAL_OUT_SUPPORTED else []) + list(real_ports)
+        # First entry: no port at all (Roblox only). Without it the list always
+        # fell back to its first port - on Windows the built-in "Microsoft GS
+        # Wavetable Synth" - so everything played also sounded through the PC.
+        display = ([NO_PORT_LABEL] + ([BUILTIN_PORT_LABEL] if VIRTUAL_OUT_SUPPORTED else [])
+                   + list(real_ports))
         self.port_cb.configure(values=display)
-        if display:
-            target = self.cfg.get("last_port") if hasattr(self, "cfg") else None
-            idx = None
-            for i, p in enumerate(display):
-                if target and target.lower() in p.lower():
-                    idx = i
-                    break
-                if "loopbe" in p.lower() or "loopmidi" in p.lower():
-                    idx = i
-            self.port_cb.current(idx if idx is not None else 0)
-        else:
+        target = self.cfg.get("last_port") if hasattr(self, "cfg") else None
+        idx = None
+        for i, p in enumerate(display):
+            if target and target.lower() in p.lower():
+                idx = i
+                break
+            if "loopbe" in p.lower() or "loopmidi" in p.lower():
+                idx = i
+        if idx is None:
+            idx = 1 if VIRTUAL_OUT_SUPPORTED else 0  # our own port, else none
+        self.port_cb.current(idx)
+        if not real_ports and not VIRTUAL_OUT_SUPPORTED:
             self._append_log("No MIDI output ports found. To drive Synthesia or a "
                              "DAW, install loopMIDI (see Help), then Refresh - this "
                              "isn't needed for Roblox.")
@@ -3802,7 +4039,7 @@ class App(tk.Tk):
     def _selected_output(self):
         """Translate the output dropdown into what the controller expects:
         'virtual' for our built-in port, an rtmidi index for a real port, or -1."""
-        sel = self.port_cb.current()
+        sel = self.port_cb.current() - 1  # entry 0 is "no port"
         if sel < 0:
             return -1
         if VIRTUAL_OUT_SUPPORTED:
@@ -3816,7 +4053,7 @@ class App(tk.Tk):
                 messagebox.showinfo("Select a device",
                                     "Scan and pick your piano first.")
                 return
-            if self.port_cb.current() < 0 and not self.roblox_var.get():
+            if self._selected_output() == -1 and not self.roblox_var.get():
                 messagebox.showinfo("Select an output",
                                     "Pick a MIDI output port (e.g. LoopBe), "
                                     "or enable Roblox keystroke output.")
@@ -3954,36 +4191,49 @@ class App(tk.Tk):
         self.controller.remap_ch1 = self.ch1_var.get()
         self.controller.clean_output = self.clean_var.get()
         self.controller.play_to_output = self.play_out_var.get()
-        self.controller.roblox.enabled = self.roblox_var.get()
+        rbx_mode = "midiconnect"
         if self.roblox_mode_var.get() == ROBLOX_MODES[1]:
-            self.controller.roblox.mode = "keyboard"
+            rbx_mode = "keyboard"
             if not self.controller.roblox.kbd_map:
                 self.controller.roblox.set_keyboard_map(build_keyboard_map())
-        else:
-            self.controller.roblox.mode = "midiconnect"
+        # (lets go of whatever is held under the old settings first)
+        self.controller.roblox.configure(self.roblox_var.get(), rbx_mode,
+                                         self.extra_pedals_var.get())
         self.controller.loop_play = self.loop_var.get()
         self.controller.wait_mode = self.wait_var.get()
-        try:
-            ms = max(5, int(self.gap_var.get()))
-            self.controller._ble_interval = ms / 1000.0
-        except Exception:
-            pass
-        try:
-            buf = max(20, int(self.buffer_var.get()))
-            self.controller._ble_lookahead = buf / 1000.0
-        except Exception:
-            pass
+        # (clamped at both ends: a typed 9999 used to mean a 10-second gap)
+        ms = min(100, max(5, self._int(self.gap_var, 15)))
+        self.controller._ble_interval = ms / 1000.0
+        buf = min(1000, max(20, self._int(self.buffer_var, 30)))
+        self.controller._ble_lookahead = buf / 1000.0
         self.controller._running_status = self.pack_var.get()
+
+    @staticmethod
+    def _int(var, default):
+        """A number box's value, or `default` when it is empty or not a number
+        (IntVar.get() raises then - which used to stop the window closing)."""
+        try:
+            return int(var.get())
+        except Exception:
+            return default
+
+    def _spin_commit(self, _=None):
+        """A number typed into a box (the arrows already apply themselves)."""
+        try:
+            self._sync_settings()
+            self._on_voice()
+        except Exception:
+            pass
 
     def _on_voice(self, _=None):
         if self.voice_on_var.get():
-            program = max(0, min(127, int(self.voice_num.get())))
+            program = max(0, min(127, self._int(self.voice_num, 0)))
             self.controller.select_voice(program)
         else:
             self.controller.select_voice(None)
 
     def on_test_voice(self):
-        program = max(0, min(127, int(self.voice_num.get())))
+        program = max(0, min(127, self._int(self.voice_num, 0)))
         self.controller.test_voice(program)
         self._append_log(f"Testing voice #{program}")
 
@@ -4223,6 +4473,17 @@ class App(tk.Tk):
                 self.cfg = json.loads(CONFIG_PATH.read_text())
         except Exception:
             self.cfg = {}
+        if not isinstance(self.cfg, dict):
+            self.cfg = {}
+        try:
+            self._apply_config()
+        except Exception:
+            # readable JSON with a wrong kind of value in it (hand-edited):
+            # start from the defaults instead of failing on every launch
+            self.cfg = {}
+            self._apply_config()
+
+    def _apply_config(self):
         self.set_transpose(int(self.cfg.get("transpose", 0)))
         self.vel_var.set(int(self.cfg.get("vel_scale", 100)))
         self._on_vel()
@@ -4242,6 +4503,7 @@ class App(tk.Tk):
         self.buffer_var.set(int(self.cfg.get("ble_buffer_ms", 30)))
         self.pack_var.set(bool(self.cfg.get("running_status", True)))
         self.roblox_var.set(bool(self.cfg.get("roblox", False)))
+        self.extra_pedals_var.set(bool(self.cfg.get("roblox_extra_pedals", True)))
         rmode = self.cfg.get("roblox_mode", ROBLOX_MODES[0])
         rmode = {"Piano Rooms (MIDI mod)": "MidiConnect",
                  "Virtual Piano / keyboard": "QWERTY output"}.get(rmode, rmode)
@@ -4274,14 +4536,15 @@ class App(tk.Tk):
             "remap_ch1": self.ch1_var.get(),
             "play_to_output": self.play_out_var.get(),
             "loop": self.loop_var.get(),
-            "piano_voice": (int(self.voice_num.get())
+            "piano_voice": (self._int(self.voice_num, 0)
                             if self.voice_on_var.get() else -1),
             "clean_output": self.clean_var.get(),
-            "ble_interval_ms": int(self.gap_var.get()),
-            "ble_buffer_ms": int(self.buffer_var.get()),
+            "ble_interval_ms": self._int(self.gap_var, 15),
+            "ble_buffer_ms": self._int(self.buffer_var, 30),
             "running_status": self.pack_var.get(),
             "roblox": self.roblox_var.get(),
             "roblox_mode": self.roblox_mode_var.get(),
+            "roblox_extra_pedals": self.extra_pedals_var.get(),
             "auto_reconnect": self.autorecon_var.get(),
             "auto_connect": self.autoconn_var.get(),
             "source_name": self.source_cb.get(),
@@ -4303,12 +4566,31 @@ class App(tk.Tk):
                 self._hk_listener.stop()
         except Exception:
             pass
+        if getattr(self, "_closing", False):
+            return
+        self._closing = True
         try:
             self.controller.stop_play()
+            self.controller.panic()       # key-ups and pedal-ups before the link goes
             self.controller.disconnect()
         except Exception:
             pass
-        self._save_config()
+        try:
+            self._save_config()
+        except Exception:
+            pass  # (a save problem must never keep the window open)
+        self._close_wait(20)
+
+    def _close_wait(self, tries):
+        """Give the Bluetooth link and the queued key releases up to 2 seconds
+        to finish before the window (and its worker threads) go away."""
+        try:
+            busy = bool(getattr(self.controller, "_active", False))
+        except Exception:
+            busy = False
+        if busy and tries > 0:
+            self.after(100, lambda: self._close_wait(tries - 1))
+            return
         self.after(150, self.destroy)
 
 
